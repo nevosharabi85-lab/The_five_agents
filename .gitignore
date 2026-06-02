@@ -1,0 +1,18 @@
+# Environment / secrets — never commit real values
+.env
+.env.local
+.env.*.local
+
+# Keep the template tracked
+!.env.example
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+
+# Dependencies (for future code)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
